@@ -123,7 +123,7 @@ Let me know if you want to include a *payload* that changes the system sound to 
 
 ---
 
-Developed with much anguish by [@ivanbg_2004](https://github.com/ivanbg2004) and forced to be remastered by [Oblivion](https://odh.ivan-vcard.xyz) 6 years later.
+Developed with much anguish by [@ivanbg_2004](https://github.com/ivanbg2004) and forced to be remastered by [Oblivion](https://obliviondh.com) 6 years later.
 Oblivion is a Linux-first company, but we reluctantly support other platforms.
 
 
